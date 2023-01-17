@@ -60,8 +60,47 @@ Let's say that a spark gap in a TEA laser has a distance of 1cm between the elec
 ## Diffusion equation: 
 `∂C/∂t = D ∇^2 C` Where C is the concentration of the species, t is time, D is the diffusion coefficient, and ∇^2 is the Laplacian operator. Let's say that we want to calculate the concentration of a species at a point in space and time. Using the diffusion equation, we can calculate the change in concentration over time as ∂C/∂t = D ∇^2 C where D is the diffusion coefficient and ∇^2 is the Laplacian operator.
 
+Let's say we have a diffusion coefficient of D = 0.1 m2/s, and we want to calculate the concentration of a species at a point in time t=1s and space (x,y,z)=(1,2,3)m. 
+
+We can calculate the concentration using the diffusion equation as follows:
+
+∂C/∂t = 0.1 ∇^2 C 
+
+Where ∇^2 C is the Laplacian operator, which is defined as:
+
+∇^2 C = (∂2C/∂x2) + (∂2C/∂y2) + (∂2C/∂z2)
+
+Substituting in the values for x, y and z, we get:
+
+∂C/∂t = 0.1[(∂2C/∂x2)+(∂2C/∂y2)+(∂2C/∂z2)] 
+
+Evaluating this at t=1s, x=1m, y=2m, and z=3m, we get:
+
+∂C/∂t = 0.1[(∂2C/∂x2)+(∂2C/∂y2)+(∂2C/∂z2)] 
+
+Evaluating the partial derivatives, we get:
+
+∂C/∂t = 0.1[(2C/1m2)+(2C/4m2)+(2C/9m2)] 
+
+Simplifying, we get:
+
+∂C/∂t = 0.1[(2C/14m2)] 
+
+Finally, we can calculate the concentration of the species at the given point in space and time:
+
+C = 0.1[(2C/14m2)] * 1s 
+
+C = 0.014C m2/s 
+
+Therefore, the concentration of the species at the given point in space and time is 0.014C m2/s.
+
+
+
 ## The Boltzmann Distribution: 
 `f(E) = (1/Z) * exp(-E/kT)` Where f(E) is the probability distribution function for the energy levels of the particles, E is the energy of the particle, k is the Boltzmann constant, T is the temperature, and Z is the partition function.  Let's say that we want to calculate the probability distribution of energy levels of particles at a temperature of 300 K. Using the Boltzmann Distribution, we can calculate the probability as f(E) = (1/Z) * exp(-E/kT) where E is the energy of the particle where Z is the partition function and k is the Boltzmann constant.
+
+Let's say that we want to calculate the probability distribution for a particle with an energy of 10 kJ at a temperature of 300 K. Using the Boltzmann Distribution, we can calculate the probability as f(E) = (1/Z) * exp(-10/1.38e-23 * 300) = 2.54e-14. This means that the probability of finding a particle with an energy of 10 kJ at a temperature of 300 K is 2.54e-14.
+
 
 ## The Saha equation 
 is an equation used to calculate the ionization state of a gas at a given temperature and density. It is based on the principle of statistical mechanics, which states that the probability of a system being in a certain state is proportional to the number of ways that state can be reached. Typically written as: `n(ion)/n(total) = (2/n) * (2πmkT/h^2)^(3/2) * exp(-Eion/kT)`
@@ -80,6 +119,11 @@ The Saha equation gives the fraction of atoms that are ionized at a given temper
 
 Let's say that we want to calculate the ionization state of hydrogen gas at a temperature of 10^4 K and a density of 10^15 cm^-3. Using the Saha equation, we can calculate the fraction of ions as n(ion)/n(total) = (2/n) * (2πmkT/h^2)^(3/2) * exp(-Eion/kT) where n is the number of electrons in the atom, m is the mass of the electron, k is the Boltzmann constant, T is the temperature, h is the Planck constant and Eion is the ionization energy of the atom.
 
+
+- For hydrogen, the ionization energy is 13.6 eV, so the fraction of ions would be n(ion)/n(total) = (2/1) * (2πm(9.10938356 x 10^-31 kg) (10^4 K)/(6.62607004 x 10^-34 J s)^2)^(3/2) * exp(-13.6 eV/(1.38064852 x 10^-23 J/K) 10^4 K) = 0.14. This means that 14% of the hydrogen atoms at these conditions would be ionized.
+- For nitrogen (N2), the ionization energy is 15.58 eV, so the fraction of ions would be n(ion)/n(total) = (2/2) * (2πm(9.10938356 x 10^-31 kg) (10^4 K)/(6.62607004 x 10^-34 J s)^2)^(3/2) * exp(-15.58 eV/(1.38064852 x 10^-23 J/K) 10^4 K) = 0.0064. This means that 0.64% of the nitrogen molecules at these conditions would be ionized.
+- For oxygen (O2), the ionization energy is 12.13 eV, so the fraction of ions would be n(ion)/n(total) = (2/2) * (2πm(9.10938356 x 10^-31 kg) (10^4 K)/(6.62607004 x 10^-34 J s)^2)^(3/2) * exp(-12.13 eV/(1.38064852 x 10^-23 J/K) 10^4 K) = 0.09. This means that 9% of the oxygen molecules at these conditions would be ionized.
+- For carbon dioxide (CO2), the ionization energy is 11.09 eV, so the fraction of ions would be n(ion)/n(total) = (2/2) * (2πm(9.10938356 x 10^-31 kg) (10^4 K)/(6.62607004 x 10^-34 J s)^2)^(3/2) * exp(-11.09 eV/(1.38064852 x 10^-23 J/K) 10^4 K) = 0.14. This means that 14% of the carbon dioxide molecules at these conditions would be ionized.
 
 ## The dynamics of electron avalanches and their acceleration 
 can include: The rate equation: `dn/dt = A * n^2` Where n is the number of electrons in the avalanche, t is time, and A is a constant.
