@@ -1,3 +1,7 @@
+
+![image](https://user-images.githubusercontent.com/58069246/212795316-c26851a8-7502-4067-85bf-f5e082c1a7bb.png)
+
+
 ## A TEA laser, 
 or Transversely Excited Atmospheric (TEA) laser, is a type of gas laser that uses a high voltage electrical discharge to excite a gas mixture inside the laser cavity, creating a population inversion and generating laser light.
 The most common gas mixture used in TEA lasers is a mixture of helium and neon, but other gases such as argon and krypton can also be used. The electrical discharge is created by applying a high voltage, typically on the order of several kilovolts, across electrodes placed inside the laser cavity.
