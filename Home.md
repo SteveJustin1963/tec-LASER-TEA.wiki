@@ -62,7 +62,11 @@ Where C is the concentration of the species, t is time, D is the diffusion coeff
 - The Boltzmann Distribution: f(E) = (1/Z) * exp(-E/kT)
 Where f(E) is the probability distribution function for the energy levels of the particles, E is the energy of the particle, k is the Boltzmann constant, T is the temperature, and Z is the partition function.  Let's say that we want to calculate the probability distribution of energy levels of particles at a temperature of 300 K. Using the Boltzmann Distribution, we can calculate the probability as f(E) = (1/Z) * exp(-E/kT) where E is the energy of the particle where Z is the partition function and k is the Boltzmann constant.
 
-- The Saha equation is an equation used to calculate the ionization state of a gas at a given temperature and density. It is based on the principle of statistical mechanics, which states that the probability of a system being in a certain state is proportional to the number of ways that state can be reached. The Saha equation is typically written as: `n(ion)/n(total) = (2/n) * (2πmkT/h^2)^(3/2) * exp(-Eion/kT)` where:
+- The Saha equation is an equation used to calculate the ionization state of a gas at a given temperature and density. It is based on the principle of statistical mechanics, which states that the probability of a system being in a certain state is proportional to the number of ways that state can be reached. 
+
+The Saha equation is typically written as: 
+```n(ion)/n(total) = (2/n) * (2πmkT/h^2)^(3/2) * exp(-Eion/kT)```
+where:
 - n(ion) is the number density of ions in a certain ionization state
 - n(total) is the total number density of the element (ions and neutral atoms)
 - n is the number of electrons in the atom
@@ -112,8 +116,59 @@ Please note that the above example is an ideal case scenario, in reality the equ
 
 - The Fokker-Planck equation: `dP/dt = -∂(F/m)/∂x * dP/dx + D ∇^2 P` Where P is the probability density function for the position and velocity of the electrons, t is time, F is the force acting on the electrons, m is the mass of the electrons, D is the diffusion coefficient, and ∇^2 is the Laplacian operator.
 
+Let's say we want to find the Fokker-Planck equation for a system of two electrons. The position of the electrons is given by x1 and x2, and the velocity of the electrons is given by v1 and v2. The force acting on the electrons is given by F1 and F2. The mass of the electrons is given by m1 and m2. The diffusion coefficient is given by D. We can then write the Fokker-Planck equation as: `dP/dt = -(F1/m1)*dP/dx1 – (F2/m2)*dP/dx2 + D*∇^2P ` where P is the probability density function for the position and velocity of the electrons. 
+
+Let's say we want to calculate the probability density function at a specific point in time, t0. We can calculate the probability density function at this point as: 
+`P(x1,x2,v1,v2,t0) = ∫P(x1,x2,v1,v2,t)dt` where `P(x1,x2,v1,v2,t)` is the probability density function at time t, and the integral is evaluated from t0 to infinity. 
+
+Using the Fokker-Planck equation, we can then calculate the time derivative of `P(x1,x2,v1,v2,t0)` as: 
+
+`dP/dt = -(F1/m1)*dP/dx1 – (F2/m2)*dP/dx2 + D*∇^2P `
+
+where `∇^2P` is the Laplacian operator. 
+
+Therefore, the Fokker-Planck equation for a system of two electrons is: 
+
+`dP/dt = -(F1/m1)*dP/dx1 – (F2/m2)*dP/dx2 + D*∇^2P`
+
+substitute typical values and compute...
+
+Let's say we want to compute the Fokker-Planck equation for a system of two electrons with typical values. The position of the electrons is given by x1 = 5 and x2 = 10, the velocity of the electrons is given by v1 = 20 and v2 = 30, the force acting on the electrons is given by F1 = 100 and F2 = 200, the mass of the electrons is given by m1 = 1 and m2 = 2, and the diffusion coefficient is given by D = 0.5. 
+
+We can then write the Fokker-Planck equation as: 
+
+`dP/dt = -(100/1)*dP/dx1 – (200/2)*dP/dx2 + 0.5*∇^2P `
+
+where P is the probability density function for the position and velocity of the electrons. 
+
+Therefore, the Fokker-Planck equation for a system of two electrons with the given parameters is: 
+
+`dP/dt = -100*dP/dx1 – 100*dP/dx2 + 0.5*∇^2P`
+
+
 - The Nonlinear Schrodinger Equation: `i * ∂ψ/∂t = -(1/2m) * ∇^2ψ + V(x)ψ` Where ψ is the wave function of the system, t is time, m is the mass of the electrons, V(x) is the potential energy of the system, and ∇^2 is the Laplacian operator.
 
+Let's consider a simple example of a one-dimensional system with a mass of 1 atomic mass unit (1 amu), a potential energy of 1 eV, and a wavefunction ψ(x,t) at time t = 0. We can then write the Nonlinear Schrodinger Equation as:
+
+i * ∂ψ/∂t  = -(1/2) * ∇^2ψ + V(x)ψ
+
+At t = 0, the derivative with respect to time is zero, so the equation simplifies to:
+
+-(1/2) * ∇^2ψ + V(x)ψ = 0
+
+Now, we can apply the Laplacian operator to the wavefunction, which yields:
+
+-(1/2) * ∂^2ψ/∂x^2 + V(x)ψ = 0
+
+For our example, the potential energy is assumed to be constant over the range of x, so it can be taken outside the derivative and the equation simplifies to:
+
+-(1/2) * ∂^2ψ/∂x^2 + 1 eVψ = 0
+
+We can then solve this equation for the wavefunction:
+
+ψ(x) = Ae^(-(x^2)/2) + Be^(1eVx)
+
+where A and B are constants.
 
 
 
