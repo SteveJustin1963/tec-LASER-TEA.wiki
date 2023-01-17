@@ -49,23 +49,23 @@ The rise time of the voltage, which is the rate at which the voltage increases, 
 Electrophilic molecules, which are molecules that have a strong attraction to electrons, can also capture electrons before they can generate an avalanche. This process is known as electron trapping. Thermal effects can also destabilize a homogeneous discharge, while electron and ion diffusion can stabilize it.
 
 ## The mathematical equations in a spark gap in a TEA laser can include:
-- Coulomb's Law: `E = k * (q1 * q2) / (r^2)` 
-Where E is the field strength, k is Coulomb's constant, q1 and q2 are the charges, and r is the distance between them.
+
+## Coulomb's Law: 
+`E = k * (q1 * q2) / (r^2)` Where E is the field strength, k is Coulomb's constant, q1 and q2 are the charges, and r is the distance between them.
 Let's say that a spark gap in a TEA laser has a distance of 1cm between the electrodes and a charge of 1 Coulomb on each electrode. Using Coulomb's Law, we can calculate the electric field strength as E = (8.99 x 10^9 N * m^2/C^2) * (1 C * 1 C) / (0.01 m)^2 = 8.99 x 10^7 N/C
 
-- The Lorentz equation: `F = qE + qv x B`
-Where F is the force on the charged particle, q is the charge, E is the electric field, v is the velocity of the particle, and B is the magnetic field.  Let's say that a charged particle with a charge of 1 Coulomb is moving with a velocity of 1 m/s in an electric field with a strength of 1 N/C and a magnetic field with a strength of 0.5 T. Using the Lorentz equation, we can calculate the force acting on the particle as F = 1 C * 1 N/C + (1 C * 1 m/s) * (0.5 T) = 1 N
+## The Lorentz equation: 
+`F = qE + qv x B` Where F is the force on the charged particle, q is the charge, E is the electric field, v is the velocity of the particle, and B is the magnetic field.  Let's say that a charged particle with a charge of 1 Coulomb is moving with a velocity of 1 m/s in an electric field with a strength of 1 N/C and a magnetic field with a strength of 0.5 T. Using the Lorentz equation, we can calculate the force acting on the particle as F = 1 C * 1 N/C + (1 C * 1 m/s) * (0.5 T) = 1 N
 
--Diffusion equation: `∂C/∂t = D ∇^2 C`
-Where C is the concentration of the species, t is time, D is the diffusion coefficient, and ∇^2 is the Laplacian operator. Let's say that we want to calculate the concentration of a species at a point in space and time. Using the diffusion equation, we can calculate the change in concentration over time as ∂C/∂t = D ∇^2 C where D is the diffusion coefficient and ∇^2 is the Laplacian operator.
+## Diffusion equation: 
+`∂C/∂t = D ∇^2 C` Where C is the concentration of the species, t is time, D is the diffusion coefficient, and ∇^2 is the Laplacian operator. Let's say that we want to calculate the concentration of a species at a point in space and time. Using the diffusion equation, we can calculate the change in concentration over time as ∂C/∂t = D ∇^2 C where D is the diffusion coefficient and ∇^2 is the Laplacian operator.
 
-- The Boltzmann Distribution: f(E) = (1/Z) * exp(-E/kT)
-Where f(E) is the probability distribution function for the energy levels of the particles, E is the energy of the particle, k is the Boltzmann constant, T is the temperature, and Z is the partition function.  Let's say that we want to calculate the probability distribution of energy levels of particles at a temperature of 300 K. Using the Boltzmann Distribution, we can calculate the probability as f(E) = (1/Z) * exp(-E/kT) where E is the energy of the particle where Z is the partition function and k is the Boltzmann constant.
+## The Boltzmann Distribution: 
+`f(E) = (1/Z) * exp(-E/kT)` Where f(E) is the probability distribution function for the energy levels of the particles, E is the energy of the particle, k is the Boltzmann constant, T is the temperature, and Z is the partition function.  Let's say that we want to calculate the probability distribution of energy levels of particles at a temperature of 300 K. Using the Boltzmann Distribution, we can calculate the probability as f(E) = (1/Z) * exp(-E/kT) where E is the energy of the particle where Z is the partition function and k is the Boltzmann constant.
 
-- The Saha equation is an equation used to calculate the ionization state of a gas at a given temperature and density. It is based on the principle of statistical mechanics, which states that the probability of a system being in a certain state is proportional to the number of ways that state can be reached. 
+## The Saha equation 
+is an equation used to calculate the ionization state of a gas at a given temperature and density. It is based on the principle of statistical mechanics, which states that the probability of a system being in a certain state is proportional to the number of ways that state can be reached. Typically written as: `n(ion)/n(total) = (2/n) * (2πmkT/h^2)^(3/2) * exp(-Eion/kT)`
 
-The Saha equation is typically written as: 
-```n(ion)/n(total) = (2/n) * (2πmkT/h^2)^(3/2) * exp(-Eion/kT)```
 where:
 - n(ion) is the number density of ions in a certain ionization state
 - n(total) is the total number density of the element (ions and neutral atoms)
@@ -81,7 +81,8 @@ The Saha equation gives the fraction of atoms that are ionized at a given temper
 Let's say that we want to calculate the ionization state of hydrogen gas at a temperature of 10^4 K and a density of 10^15 cm^-3. Using the Saha equation, we can calculate the fraction of ions as n(ion)/n(total) = (2/n) * (2πmkT/h^2)^(3/2) * exp(-Eion/kT) where n is the number of electrons in the atom, m is the mass of the electron, k is the Boltzmann constant, T is the temperature, h is the Planck constant and Eion is the ionization energy of the atom.
 
 
-- The dynamics of electron avalanches and their acceleration can include: The rate equation: `dn/dt = A * n^2` Where n is the number of electrons in the avalanche, t is time, and A is a constant.
+## The dynamics of electron avalanches and their acceleration 
+can include: The rate equation: `dn/dt = A * n^2` Where n is the number of electrons in the avalanche, t is time, and A is a constant.
 
 Let's say we want to calculate the number of electrons in an avalanche at a given time. We know that the rate equation for this process is 
 `dn/dt = A * n^2` , where A is a constant. We are given that the initial number of electrons in the avalanche is 100 and the constant A is 0.1. We want to calculate the number of electrons in the avalanche after 2 seconds.
@@ -110,11 +111,10 @@ n(t=2s)^3 = (3 * (100-99))/(0.1)
 n(t=2s)^3 = 300
 n(t=2s) = ∛300 = 10
 ```
-So the number of electrons in the avalanche after 2 seconds is 10.
+So the number of electrons in the avalanche after 2 seconds is 10. note that the example is an ideal case scenario, in reality the equation is much more complex and the parameters are not that simple and also the above calculation doesn't take into account the real-world constraints like the pressure,temperature,gas mixture etc.
 
-Please note that the above example is an ideal case scenario, in reality the equation is much more complex and the parameters are not that simple and also the above calculation doesn't take into account the real-world constraints like the pressure,temperature,gas mixture etc.
-
-- The Fokker-Planck equation: `dP/dt = -∂(F/m)/∂x * dP/dx + D ∇^2 P` Where P is the probability density function for the position and velocity of the electrons, t is time, F is the force acting on the electrons, m is the mass of the electrons, D is the diffusion coefficient, and ∇^2 is the Laplacian operator.
+## The Fokker-Planck equation: 
+`dP/dt = -∂(F/m)/∂x * dP/dx + D ∇^2 P` Where P is the probability density function for the position and velocity of the electrons, t is time, F is the force acting on the electrons, m is the mass of the electrons, D is the diffusion coefficient, and ∇^2 is the Laplacian operator.
 
 Let's say we want to find the Fokker-Planck equation for a system of two electrons. The position of the electrons is given by x1 and x2, and the velocity of the electrons is given by v1 and v2. The force acting on the electrons is given by F1 and F2. The mass of the electrons is given by m1 and m2. The diffusion coefficient is given by D. We can then write the Fokker-Planck equation as: `dP/dt = -(F1/m1)*dP/dx1 – (F2/m2)*dP/dx2 + D*∇^2P ` where P is the probability density function for the position and velocity of the electrons. 
 
@@ -146,7 +146,8 @@ Therefore, the Fokker-Planck equation for a system of two electrons with the giv
 `dP/dt = -100*dP/dx1 – 100*dP/dx2 + 0.5*∇^2P`
 
 
-- The Nonlinear Schrodinger Equation: `i * ∂ψ/∂t = -(1/2m) * ∇^2ψ + V(x)ψ` Where ψ is the wave function of the system, t is time, m is the mass of the electrons, V(x) is the potential energy of the system, and ∇^2 is the Laplacian operator.
+## The Nonlinear Schrodinger Equation: 
+`i * ∂ψ/∂t = -(1/2m) * ∇^2ψ + V(x)ψ` Where ψ is the wave function of the system, t is time, m is the mass of the electrons, V(x) is the potential energy of the system, and ∇^2 is the Laplacian operator.
 
 Let's consider a simple example of a one-dimensional system with a mass of 1 atomic mass unit (1 amu), a potential energy of 1 eV, and a wavefunction ψ(x,t) at time t = 0. We can then write the Nonlinear Schrodinger Equation as:
 
